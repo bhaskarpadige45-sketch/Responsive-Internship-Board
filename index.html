@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Find internship opportunities across different domains.">
+    <title>Internship Board</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Internship Board</h1>
+        <p>Find your next internship opportunity</p>
+    </header>
+
+    <main>
+        <section class="search-section">
+            <h2>Find Internships</h2>
+
+            <label for="searchInput">Search internships</label>
+            <input
+                type="search"
+                id="searchInput"
+                placeholder="Search by internship title..."
+            >
+        </section>
+
+        <section class="filter-section">
+            <h2>Filter Internships</h2>
+
+            <label for="domainFilter">Select Domain</label>
+            <select id="domainFilter">
+                <option value="all">All Domains</option>
+                <option value="Full Stack Development">Full Stack Development</option>
+                <option value="UI/UX">UI/UX</option>
+                <option value="Data Analytics">Data Analytics</option>
+                <option value="Cyber Security">Cyber Security</option>
+            </select>
+
+            <label for="modeFilter">Select Work Mode</label>
+            <select id="modeFilter">
+                <option value="all">All Modes</option>
+                <option value="Remote">Remote</option>
+                <option value="Hybrid">Hybrid</option>
+                <option value="On-site">On-site</option>
+            </select>
+        </section>
+
+        <section class="internship-section">
+            <h2>Available Internships</h2>
+            <div id="internshipList" class="internship-list">
+                <p>Loading internships...</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Internship Board | Built by Me</p>
+    </footer>
+
+    
+    <!-- Internship Details Dialog -->
+<dialog id="detailsDialog">
+    <h2 id="detailTitle"></h2>
+    <div id="detailContent"></div>
+    <button id="applyButton" type="button">Apply Now</button>
+    <button id="closeDialog" type="button">Close</button>
+</dialog>
+
+<!-- Application Form Dialog -->
+<dialog id="applicationDialog">
+    <h2>Apply for Internship</h2>
+
+    <form id="applicationForm">
+        <label for="applicantName">Full Name</label>
+        <input type="text" id="applicantName" required>
+
+        <label for="applicantEmail">Email</label>
+        <input type="email" id="applicantEmail" required>
+
+        <label for="resumeUrl">Resume URL</label>
+        <input type="url" id="resumeUrl" required>
+
+        <button type="submit">Submit Application</button>
+        <button type="button" id="closeApplication">Cancel</button>
+    </form>
+
+    <p id="formMessage" aria-live="polite"></p>
+
+</dialog>
+<script src="script.js"></script>
+</body>
+</html>
