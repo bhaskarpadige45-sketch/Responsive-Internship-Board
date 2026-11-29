@@ -73,3 +73,7 @@ Created as part of the EdVyro Full Stack Development internship task.
 
 ### Desktop View (1366px)
 ![Desktop View](screenshots/desktop.png)
+
+## Live Website
+
+[View Responsive Internship Board](https://bhaskarpadige45-sketch.github.io/Responsive-Internship-Board/)
