@@ -62,3 +62,14 @@ To build an accessible and responsive internship listing interface using HTML, C
 ## Author
 
 Created as part of the EdVyro Full Stack Development internship task.
+
+## Responsive Design Screenshots
+
+### Mobile View (360px)
+![Mobile View](screenshots/mobile.png)
+
+### Tablet View (768px)
+![Tablet View](screenshots/tablet.png)
+
+### Desktop View (1366px)
+![Desktop View](screenshots/desktop.png)
