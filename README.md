@@ -74,6 +74,16 @@ Created as part of the EdVyro Full Stack Development internship task.
 ### Desktop View (1366px)
 ![Desktop View](screenshots/desktop.png)
 
+![Mobile Screenshot](screenshots/mobile.png)
+
+![Tablet Screenshot](screenshots/tablet.png)
+
+![Desktop Screenshot](screenshots/desktop.png)
+
+## Live Website
+
+[View Responsive Internship Board](https://bhaskarpadige45-sketch.github.io/Responsive-Internship-Board/)
+
 ## Live Website
 
 [View Responsive Internship Board](https://bhaskarpadige45-sketch.github.io/Responsive-Internship-Board/)
